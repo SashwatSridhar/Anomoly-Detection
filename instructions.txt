@@ -1,0 +1,42 @@
+Instructions:
+
+Open the github and download files
+
+Tasks that are remaining:
+  - Run Conventional VAE, U-Net and PaDim on all 15 categories
+  - Run ablation studies on Conventional VAE (3 categories)
+  - Run ablation studies on U-Net VAE (3 categories)
+  - Run ablation studies on PaDim (3 categories)
+  - Compare results with eachother (for report and presentation)
+
+===============================================================================
+STEP 1: SETUP ON ASU SOL CLUSTER
+===============================================================================
+
+1.1 Connect to ASU VPN (Cisco)
+   - Go to: sslvpn.asu.edu/2fa
+   - Login with your ASURITE credentials
+   - Complete 2FA authentication
+   - VPN is REQUIRED even on campus!
+
+1.2 Access Sol (Choose ONE method):
+
+   METHOD A: Web Portal (Recommended - Easier)
+   - Go to: https://sol.asu.edu
+   - Login with ASURITE
+   - Click "Interactive Apps" → "VS Code Server"
+   - Settings:
+     * Account: class_stp59828057spring2026
+     * Partition: general
+     * QOS: class
+     * CPUs: 4
+     * Memory: 16GB
+     * GPU: gpu:a100:1
+     * Wall time: 04:00:00  (format HH:MM:SS, NOT D-HH)
+   - Click "Launch"
+   - Once running, click "Connect to VS Code"
+
+
+Now input the downloaded files from github to the sol server and look at the code and understand 
+I have questions I have asked Chatgpt of the code I didnt really understand 
+All questions are at the bottom of the code
