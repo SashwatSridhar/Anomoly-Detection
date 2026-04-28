@@ -1,0 +1,9 @@
+*.pth
+*.pkl
+mvtec_anomaly_detection/
+*_anomaly_maps/
+*_reconstructions/
+reconstructions/
+__pycache__/
+*.pyc
+.DS_Store
